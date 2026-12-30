@@ -1,0 +1,22 @@
+{
+  "previewOnly": true,
+  "serviceAvailable": false,
+  "synthetic": true,
+  "note": "Fixed fictitious conceptual illustration; not an actual external API response or proof of a production service. Some examples are simplified prose rather than wire contract.",
+  "exampleInput": {
+    "scenario": "Fictional one-tenant policy: viewer allows read, blocked denies read; same fictional subject has both roles.",
+    "roles": [
+      "viewer",
+      "blocked"
+    ],
+    "action": "read",
+    "expected": "DENY"
+  },
+  "illustrativeOutput": {
+    "hypotheticalDecision": "DENY",
+    "comparison": "MATCH",
+    "canAuthorizeAccess": false,
+    "approvalGranted": false,
+    "manualReviewRequired": true
+  }
+}
